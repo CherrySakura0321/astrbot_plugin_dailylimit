@@ -1990,7 +1990,7 @@ class DailyLimitPlugin(Star):
                 "══════════════\n\n"
                 f"• 当前版本：{self.plugin_version}\n"
                 "• 原作者：left666\n"
-                "• 维护：车厘子小樱 (Sakura520222)\n\n"
+                "• 维护：车厘子小樱 (CherrySakura0321)\n\n"
                 "💡 更新请使用框架插件管理页（/limit checkupdate 查看指引）"
             )
         )

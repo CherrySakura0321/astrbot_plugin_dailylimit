@@ -4,7 +4,7 @@ desc: 管理用户与群组的大模型调用额度，支持共享与独立计�
 short_desc: 用户/群组每日 LLM 调用额度限制
 version: v3.0.0
 author: 车厘子小樱
-repo: https://github.com/Sakura520222/astrbot_plugin_dailyLimit
+repo: https://github.com/CherrySakura0321/astrbot_plugin_dailyLimit
 astrbot_version: ">=4.27.0,<5"
 
 tags:

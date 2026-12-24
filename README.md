@@ -4,8 +4,8 @@
 3.0 起为 **AstrBot 原生插件形态**：本地 SQLite 存储、宿主原生插件页管理界面，
 不再依赖 Redis、不再开放独立端口。
 
-- 作者：left666（原作者）/ 车厘子小樱 Sakura520222（维护）
-- 仓库：<https://github.com/Sakura520222/astrbot_plugin_dailyLimit>
+- 作者：left666（原作者）/ 车厘子小樱 CherrySakura0321（维护）
+- 仓库：<https://github.com/CherrySakura0321/astrbot_plugin_dailyLimit>
 - 宿主要求：AstrBot / PyaBot `>=4.27.0,<5`，Python 3.10+（宿主自带 aiosqlite）
 
 ---
